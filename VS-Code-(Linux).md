@@ -8,7 +8,6 @@
 	$ npm install
 	```
 5. Make sure the path to the JDK is set correctly. It is searched in the following order:
-    * the java.home setting in VS Code settings (workspace then user settings)
     * the JDK_HOME environment variable
     * the JAVA_HOME environment variable
 6. Before starting the JDT.LS with Bazel support make sure you switched to the following branch:
