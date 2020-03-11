@@ -11,13 +11,8 @@
     * the java.home setting in VS Code settings (workspace then user settings)
     * the JDK_HOME environment variable
     * the JAVA_HOME environment variable
-6. Before starting the JDT.LS with Bazel support make sure you've done the following changes to its code:
-    * Open the class `org.eclipse.jdt.ls.core.internal.preferences.Preferences` and initialize the following fields properly: 
-      ```
-      BAZEL_DEFAULT_SRC_PATH = "/java/src"`;  
-      ...
-      boolean importBazelEnabled = getBoolean(configuration, IMPORT_BAZEL_ENABLED, true);
-      ```
+6. Before starting the JDT.LS with Bazel support make sure you switched to the following branch:
+    [vs_code_demo](https://github.com/salesforce/bazel-jdt-ls/tree/vs_code_demo)
 7. Start the JDT.LS (See [corresponding section of the dev guide](Developers-guide))
 8. In the VS Code open the `vscode-java` project
 9. In the debug viewlet, run the Launch Extension - JDTLS Client
