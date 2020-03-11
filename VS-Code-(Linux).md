@@ -19,6 +19,6 @@
       boolean importBazelEnabled = getBoolean(configuration, IMPORT_BAZEL_ENABLED, true);
       ```
 7. Start the JDT.LS (See [corresponding section of the dev guide](Developers-guide))
-8. In the VS Code open the vscode-java project
+8. In the VS Code open the `vscode-java` project
 9. In the debug viewlet, run the Launch Extension - JDTLS Client
 10. Once the test instance in started, open the project bazel-ls-demo-project
