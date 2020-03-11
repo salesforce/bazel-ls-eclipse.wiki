@@ -39,7 +39,7 @@ _File -> Open Projects from File System_
       * `bazel-ui-debug` in case you want to connect to a language server through a socket and debug the server
       * `bazel-ui` in case you want to start language server as a separate process (jar)  
       **(Known limitation)** To make this work you have to be sure that `bazel-jdt-ls` and `bazel-eclipse-ls` repositories live next to each other. Also you have to build `bazel-jdt-ls` with Maven (_./mvnw clean verify_ in the root of the repository)
-5. Once the test instance is started, locate project `bazel-ls-demo-project`, uncheck `Search for nested projects` and "Detect and configure project natures" options:  
+5. Once the test instance is started, locate project `bazel-ls-demo-project`, uncheck `Search for nested projects` and 'Detect and configure project natures' options:  
 _File -> Open Projects from File System_
 6. Now you can make some edits in dependent modules and check if code completion works
 
