@@ -1,6 +1,6 @@
 1. Install the required software:
    * latest [Visual Studio Code](https://code.visualstudio.com/)
-   * [Node.js](https://nodejs.org/) v4.0.0 or higher
+   * [Node.js](https://nodejs.org/) v4.0.0 or higher (**up to 11.x**; doesn't work with 12 and 13)
 2. Fork and clone [this repository](https://github.com/redhat-developer/vscode-java)
 3. `cd vscode-java`
 4. Install the dependencies:
