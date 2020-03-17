@@ -153,3 +153,6 @@ public class Preferences {
 }
 ```
 </p>
+</details>
+
+* ensure `com.salesforce.b2eclipse.jdt.ls` plugin is checked in eclipse.jdt.ls run configuration
