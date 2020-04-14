@@ -12,7 +12,7 @@
     * the JAVA_HOME environment variable
 6. Start the JDT.LS (See [corresponding section of the dev guide](Developers-guide))
 7. In the VS Code open the `vscode-java` project
-8. Open [`settings.json`](https://code.visualstudio.com/docs/getstarted/settings#_settings-file-locations) and append the following fields:
+8. Open [`settings.json`](https://code.visualstudio.com/docs/getstarted/settings#_settings-file-locations) (**User**) and append the following fields:
 ```javascript
 {
     // ...
