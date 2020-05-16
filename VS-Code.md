@@ -36,4 +36,9 @@ If you don't use VS Code for PDE development (specifically for `bazel-eclipse-ls
 ```
 9. In the debug viewlet, run the Launch Extension - JDTLS Client
 10. Once the test instance in started, open the project bazel-ls-demo-project
-11. Open any `.java` file to check whether code navigation (or completion) works. 
+11. Open any `.java` file to check whether code navigation (or completion) works.
+
+## Problems you can face
+In case you've run into a problem not listed here and can't find a solution, [clean the workspace directory](https://github.com/redhat-developer/vscode-java/wiki/Troubleshooting#clean-the-workspace-directory) and try again.
+
+1. If you run the launch configuration in an Eclipse instance, it will override (reformat) some of its keys. E.g. `selected_target_plugins` will become `selected_target_bundles` with a slightly different format. In that case you won't be able to run the project in VS Code getting `ClassNotFoundException`. You will have to reset the changes to the launch configuration file to make it work again in VS Code.
