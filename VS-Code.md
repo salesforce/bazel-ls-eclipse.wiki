@@ -1,5 +1,5 @@
 ## Launch/Develop the project in VS Code
-If you don't use VS Code for PDE development (specifically for `bazel-eclipse-ls`) and just want to test how it works with already started JDT LS instance (e.g. through Eclipse) then __[proceed to the next section](#connect-to-a-running-jdt-ls-instance)__.
+If you don't use VS Code for PDE development (specifically for [`bazel-ls-eclipse`](https://github.com/salesforce/bazel-ls-eclipse)) and just want to test how it works with already started JDT LS instance (e.g. through Eclipse) then __[proceed to the next section](#connect-to-a-running-jdt-ls-instance)__.
 1. Open the project directory from a VS Code instance;
 2. Install all the recommended extensions. You can do it in either ways:
    * Via popup prompt when you open the project. Click “Install All” and wait until the process is finished;
@@ -8,8 +8,8 @@ If you don't use VS Code for PDE development (specifically for `bazel-eclipse-ls
    The required set of extensions includes:
    * [Java Extension Pack](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack)
    * [Eclipse PDE support](https://marketplace.visualstudio.com/items?itemName=yaozheng.vscode-pde)
-3. Once the plugins are installed, wait until the target platform is loaded. Usually this process is started automatically. You will see a spinning icon in the status bar. More details can be found by clicking on the icon. If the process wasn’t started, locate the target platform’s file in the Explorer, right click on it and choose _Reload Target Platform_;
-4. Launch the JDT LS with Bazel support. Locate the launch file in the Explorer, right click on it and choose _Debug PDE application_.
+3. Once the plugins are installed, wait until the target platform is loaded. Usually this process is started automatically. You will see a spinning icon in the status bar. More details can be found by clicking on the icon. If the process wasn’t started, locate the [target platform’s file](com.salesforce.b2eclipse.jdt.ls/com.salesforce.b2eclipse.jdt.ls.target) in the Explorer, right click on it and choose _Reload Target Platform_;
+4. Launch the JDT LS with Bazel support. Locate the [launch file](com.salesforce.b2eclipse.jdt.ls/launch/jdt.ls.socket-stream.launch) in the Explorer, right click on it and choose _Debug PDE application_.
 
 ## Connect to a running JDT LS instance
 1. Install the required software:
