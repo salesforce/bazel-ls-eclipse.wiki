@@ -24,9 +24,8 @@ If you don't use VS Code for PDE development (specifically for [`bazel-ls-eclips
 5. Make sure the path to the JDK is set correctly. It is searched in the following order:
     * the JDK_HOME environment variable
     * the JAVA_HOME environment variable
-6. Start the JDT.LS (See [corresponding section of the dev guide](Developers-guide))
-7. In the VS Code open the `vscode-java` project
-8. Open [`settings.json`](https://code.visualstudio.com/docs/getstarted/settings#_settings-file-locations) (**User**) and append the following fields:
+6. In the VS Code open the `vscode-java` project
+7. Open [`settings.json`](https://code.visualstudio.com/docs/getstarted/settings#_settings-file-locations) (**User**) and append the following fields:
 ```javascript
 {
     // ...
@@ -34,9 +33,11 @@ If you don't use VS Code for PDE development (specifically for [`bazel-ls-eclips
     "java.import.bazel.src.path": "/java/src",
 }
 ```
+Where `java.import.bazel.src.path` specifies a path to java sources relatively to the packages in your Bazel project. So it means that all of your packages must conform to this layout.
+
 9. In the debug viewlet, run the Launch Extension - JDTLS Client
-10. Once the test instance in started, open the project bazel-ls-demo-project
-11. Open any `.java` file to check whether code navigation (or completion) works.
+10. Once the test instance in started, open your Bazel project
+11. Open any `.java` file and wait until the import process is finished (once spinner is stopped). Then you can check whether code navigation (or completion) works.
 
 ## Problems you can face
 In case you've run into a problem not listed here and can't find a solution, [clean the workspace directory](https://github.com/redhat-developer/vscode-java/wiki/Troubleshooting#clean-the-workspace-directory) and try again.
