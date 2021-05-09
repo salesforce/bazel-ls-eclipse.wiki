@@ -1,4 +1,10 @@
 ## Launch/Develop the project in Eclipse
+1. Launch an Eclipse instance
+2. Create and launch a clean workspace
+3. Open the repository by clicking `File -> Open Projects from File System...`
+4. In the Import view leave selected the following two and click `Finish`: `bazel-ls-eclipse`, `bazel-ls-eclipse/com.salesforce.b2eclipse.jdt.ls`
+5. Once the project is opened, you will see a lot of errors in the `Problems` view. It happens because we are on a default target platform. Locate the [target platform’s file](https://github.com/salesforce/bazel-ls-eclipse/blob/master/com.salesforce.b2eclipse.jdt.ls/com.salesforce.b2eclipse.jdt.ls.target) in the Explorer, open it and click `Set as Active Target Platform`.
+6. Once the target platform is set, there should be no errors. Next step - starting JDT LS instance. Locate the [launch file](https://github.com/salesforce/bazel-ls-eclipse/blob/master/com.salesforce.b2eclipse.jdt.ls/launch/jdt.ls.socket-stream.launch) in the Explorer and run it.
 
 ### Problems you can face:
 1. _Problems view_ continues to show some errors after the platform is set.
