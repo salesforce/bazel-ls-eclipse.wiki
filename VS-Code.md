@@ -43,3 +43,4 @@ Where `java.import.bazel.src.path` specifies a path to java sources relatively t
 In case you've run into a problem not listed here and can't find a solution, [clean the workspace directory](https://github.com/redhat-developer/vscode-java/wiki/Troubleshooting#clean-the-workspace-directory) and try again.
 
 1. If you run the launch configuration in an Eclipse instance, it will override (reformat) some of its keys. E.g. `selected_target_plugins` will become `selected_target_bundles` with a slightly different format. In that case you won't be able to run the project in VS Code getting `ClassNotFoundException`. You will have to reset the changes to the launch configuration file to make it work again in VS Code.
+2. Your Bazel project is being loaded too much time. First, close it. Restart the JDT LS and then try to follow the steps above once again (starting from step 9).
