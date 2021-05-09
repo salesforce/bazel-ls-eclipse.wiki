@@ -1,3 +1,6 @@
+## Prerequisites:
+* JDK 11
+
 ## Launch/Develop the project in Eclipse
 1. Launch an Eclipse instance
 2. Create and launch a clean workspace
